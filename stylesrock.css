@@ -1,0 +1,80 @@
+.div1{
+    display:flex;
+    justify-content: space-evenly;
+    width:100%;
+    height:20vh;
+    background-color: #1f2937;
+    color:lightgrey;
+    font-style: italic;
+}
+
+.div2{
+    display:flex;
+    flex-direction:column;
+    align-items: center;
+    background-color: lightgrey;
+    color:#1f2937;
+    font-style:italic;
+    height:90vh;
+}
+
+.div3{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    height:25vh;
+}
+
+.div4{
+    display:flex;
+    justify-content:space-evenly;
+    width:60%;
+}
+
+#button1{
+    border: none;        /* αφαιρεί το περίγραμμα */
+    outline: none;       /* αφαιρεί το περίγραμμα όταν επιλέγεται */
+    background: none;    /* αφαιρεί το γκρι background των κουμπιών */
+    padding: 0;          /* αφαιρεί το εσωτερικό κενό */
+    cursor: pointer;
+}
+
+#img1{
+    object-fit:cover;
+    height:200px;
+    width:200px;
+    display: block;      /* αφαιρεί μικρά κενά γύρω από την εικόνα */
+    border-radius:8px;
+}
+
+#button2{
+    border: none;        /* αφαιρεί το περίγραμμα */
+    outline: none;       /* αφαιρεί το περίγραμμα όταν επιλέγεται */
+    background: none;    /* αφαιρεί το γκρι background των κουμπιών */
+    padding: 0;          /* αφαιρεί το εσωτερικό κενό */
+    cursor: pointer;
+}
+
+#img2{
+    object-fit:cover;
+    height:200px;
+    width:200px;
+    display: block;      /* αφαιρεί μικρά κενά γύρω από την εικόνα */
+    border-radius: 12px;
+}
+
+#button3{
+    border: none;        /* αφαιρεί το περίγραμμα */
+    outline: none;       /* αφαιρεί το περίγραμμα όταν επιλέγεται */
+    background: none;    /* αφαιρεί το γκρι background των κουμπιών */
+    padding: 0;          /* αφαιρεί το εσωτερικό κενό */
+    cursor: pointer;
+}
+
+#img3{
+    object-fit:cover;
+    height:200px;
+    width:200px;
+    display: block;      /* αφαιρεί μικρά κενά γύρω από την εικόνα */
+    border-radius: 8px;
+}
